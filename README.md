@@ -82,3 +82,8 @@ Este repositório faz parte da minha trajetória de desenvolvimento profissional
 
 Além dos projetos acadêmicos, pretendo utilizar este espaço para desenvolver futuramente **projetos autorais**, utilizando dados públicos e problemas de negócio mais próximos de situações reais.
 
+---
+## 1. Laboratório Prático 1 - Dashboard Analítico de Vendas Globais
+
+<img width="1538" height="858" alt="LP-1 Dashboard Analítico de Vendas Globais" src="https://github.com/user-attachments/assets/7e72e2f8-c952-4500-a19a-7ea1f6a71d0c" />
+
