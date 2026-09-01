@@ -88,3 +88,8 @@ Além dos projetos acadêmicos, pretendo utilizar este espaço para desenvolver 
 
 <img width="1538" height="858" alt="LP-1 Dashboard Analítico de Vendas Globais" src="https://github.com/user-attachments/assets/7e72e2f8-c952-4500-a19a-7ea1f6a71d0c" />
 
+---
+## 2. Laboratório Prático 2 - Dashboard de Vendas, Custo, Margem de Lucro e KPI
+
+<img width="1395" height="797" alt="Dashboard Vendas" src="https://github.com/user-attachments/assets/37530c6d-a80a-4c3f-b608-d8c40a11d1cf" />
+
