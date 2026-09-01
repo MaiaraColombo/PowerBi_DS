@@ -93,3 +93,20 @@ Além dos projetos acadêmicos, pretendo utilizar este espaço para desenvolver 
 
 <img width="1395" height="797" alt="Dashboard Vendas" src="https://github.com/user-attachments/assets/37530c6d-a80a-4c3f-b608-d8c40a11d1cf" />
 
+---
+
+## 3. Mini-Projeto 1 - Análise de Campanhas de Marketing
+
+ ### Dashboard - Visão do Cliente
+ <img width="1419" height="794" alt="1" src="https://github.com/user-attachments/assets/a77949d7-cf4d-4a23-a72c-aae84f4c2ebf" />
+
+ ### Dashboard - Visão do Comportamento de Compra do Cliente
+  <img width="1419" height="794" alt="2" src="https://github.com/user-attachments/assets/2dcb8be7-457b-489d-b9f6-9967349618e8" />
+  
+ ### Dashboard - Visão da Performance das Campanhas de Marketing
+  <img width="1412" height="795" alt="3" src="https://github.com/user-attachments/assets/d9ee034a-5036-4755-828b-7cd595de9e88" />
+  
+### Dashboard - Visão dos Padrões de Compra no Ponto de Venda (País)
+  <img width="1392" height="763" alt="4" src="https://github.com/user-attachments/assets/9c917803-c057-48c0-bba7-ebda84fb755e" />
+
+
